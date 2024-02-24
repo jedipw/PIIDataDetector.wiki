@@ -35,6 +35,8 @@ Response
 
 `400` Fail to create the user
 
+***
+
 ### Get user's full name
 
 #### URL
@@ -75,6 +77,8 @@ Response
 
 `404` User not found
 
+***
+
 ### Change user's full name
 
 #### URL
@@ -107,3 +111,5 @@ Response
 Response
 
 `400` Fail to change the full name
+
+***
