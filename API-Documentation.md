@@ -1,12 +1,14 @@
 # API Documentation
 
-## Create a new user
+## User
 
-### URL
+### Create a new user
 
-`POST /api/createUser`
+#### URL
 
-### Request Body
+`POST /api/user/createUser`
+
+#### Request Body
 
 Parameter | Type | Description
 ----------| ---- | -----------
@@ -14,7 +16,7 @@ userId|string|User ID
 firstName|string|First Name
 lastName|string|Last Name
 
-#### Example
+##### Example
 ```json
 {
   "userId": "M1HbGuj5olMh7IGSUxsRbZvjtWQ2",
@@ -23,36 +25,36 @@ lastName|string|Last Name
 }
 ```
 
-### Success
+#### Success
 Response
 
 `200` Successfully created the user
 
-### Fail
+#### Fail
 Response
 
 `400` Fail to create the user
 
-## Get user's full name
+### Get user's full name
 
-### URL
+#### URL
 
-`GET /api/getFullName`
+`GET /api/user/getFullName`
 
-### Request Body
+#### Request Body
 
 Parameter | Type | Description
 ----------| ---- | -----------
 userId|string|User ID
 
-#### Example
+##### Example
 ```json
 {
   "userId": "M1HbGuj5olMh7IGSUxsRbZvjtWQ2"
 }
 ```
 
-### Success
+#### Success
 Response
 
 Parameter | Type | Description
@@ -60,7 +62,7 @@ Parameter | Type | Description
 firstName|string|First Name
 lastName|string|Last Name
 
-#### Example
+##### Example
 ```json
 {
   "firstName": "Pawin",
@@ -68,7 +70,7 @@ lastName|string|Last Name
 }
 ```
 
-### Fail
+#### Fail
 Response
 
 `404` User not found
