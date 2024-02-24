@@ -112,8 +112,6 @@ Response
 
 `400` Fail to change the full name
 
-***
-
 ## Text
 
 ### Create a new text
