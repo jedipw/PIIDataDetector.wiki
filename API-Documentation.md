@@ -279,3 +279,34 @@ textContent|string|Text Content
 Response
 
 `404` Text not found
+
+## Edit text title
+
+### URL
+
+`PUT /api/text/editTitle`
+
+### Request Body
+
+Parameter | Type | Description
+----------| ---- | -----------
+textId|string|Text ID
+textTitle|string|Text Title
+
+#### Example
+```json
+{
+  "textId": "4573782c4e4043c292b493d53adf8cb2",
+  "textTitle": "Design Thinking for innovation"
+}
+```
+
+### Success
+Response
+
+`200` Successfully edit the title
+
+### Fail
+Response
+
+`400` Fail to edit the title
