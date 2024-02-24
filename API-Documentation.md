@@ -1,14 +1,12 @@
-# API Documentation
+# User
 
-## User
+## Create a new user
 
-### Create a new user
-
-#### URL
+### URL
 
 `POST /api/user/createUser`
 
-#### Request Body
+### Request Body
 
 Parameter | Type | Description
 ----------| ---- | -----------
@@ -16,7 +14,7 @@ userId|string|User ID
 firstName|string|First Name
 lastName|string|Last Name
 
-##### Example
+#### Example
 ```json
 {
   "userId": "M1HbGuj5olMh7IGSUxsRbZvjtWQ2",
@@ -25,38 +23,36 @@ lastName|string|Last Name
 }
 ```
 
-#### Success
+### Success
 Response
 
 `200` Successfully created the user
 
-#### Fail
+### Fail
 Response
 
 `400` Fail to create the user
 
-***
+## Get user's full name
 
-### Get user's full name
-
-#### URL
+### URL
 
 `GET /api/user/getFullName`
 
-#### Request Body
+### Request Body
 
 Parameter | Type | Description
 ----------| ---- | -----------
 userId|string|User ID
 
-##### Example
+#### Example
 ```json
 {
   "userId": "M1HbGuj5olMh7IGSUxsRbZvjtWQ2"
 }
 ```
 
-#### Success
+### Success
 Response
 
 Parameter | Type | Description
@@ -64,7 +60,7 @@ Parameter | Type | Description
 firstName|string|First Name
 lastName|string|Last Name
 
-##### Example
+#### Example
 ```json
 {
   "firstName": "Pawin",
@@ -72,20 +68,18 @@ lastName|string|Last Name
 }
 ```
 
-#### Fail
+### Fail
 Response
 
 `404` User not found
 
-***
+## Change user's full name
 
-### Change user's full name
-
-#### URL
+### URL
 
 `PUT /api/user/changeFullName`
 
-#### Request Body
+### Request Body
 
 Parameter | Type | Description
 ----------| ---- | -----------
@@ -93,7 +87,7 @@ userId|string|User ID
 firstName|string|First Name
 lastName|string|Last Name
 
-##### Example
+#### Example
 ```json
 {
   "userId": "M1HbGuj5olMh7IGSUxsRbZvjtWQ2",
@@ -102,32 +96,32 @@ lastName|string|Last Name
 }
 ```
 
-#### Success
+### Success
 Response
 
 `200` Successfully change the full name
 
-#### Fail
+### Fail
 Response
 
 `400` Fail to change the full name
 
-## Text
+# Text
 
-### Create a new text with title
+## Create a new text with title
 
-#### URL
+### URL
 
 `POST /api/text/createTextWithTitle`
 
-#### Request Body
+### Request Body
 
 Parameter | Type | Description
 ----------| ---- | -----------
 userId|string|User ID
 textTitle|string|Text Title
 
-##### Example
+#### Example
 ```json
 {
   "userId": "M1HbGuj5olMh7IGSUxsRbZvjtWQ2",
@@ -135,41 +129,39 @@ textTitle|string|Text Title
 }
 ```
 
-#### Success
+### Success
 Response
 
 Parameter | Type | Description
 ----------| ---- | -----------
 textId|string|Text ID
 
-##### Example
+#### Example
 ```json
 {
   "textId": "4573782c4e4043c292b493d53adf8cb2"
 }
 ```
 
-#### Fail
+### Fail
 Response
 
 `400` Fail to create the text
 
-***
+## Create a new text with content
 
-### Create a new text with content
-
-#### URL
+### URL
 
 `POST /api/text/createTextWithContent`
 
-#### Request Body
+### Request Body
 
 Parameter | Type | Description
 ----------| ---- | -----------
 userId|string|User ID
 textContent|string|Text Content
 
-##### Example
+#### Example
 ```json
 {
   "userId": "M1HbGuj5olMh7IGSUxsRbZvjtWQ2",
@@ -177,47 +169,45 @@ textContent|string|Text Content
 }
 ```
 
-#### Success
+### Success
 Response
 
 Parameter | Type | Description
 ----------| ---- | -----------
 textId|string|Text ID
 
-##### Example
+#### Example
 ```json
 {
   "textId": "4573782c4e4043c292b493d53adf8cb2"
 }
 ```
 
-#### Fail
+### Fail
 Response
 
 `400` Fail to create the text
 
-***
+## Get all user's text
 
-### Get all user's text
-
-#### URL
+### URL
 
 `GET /api/text/getAllText`
 
-#### Request Body
+### Request Body
 
 Parameter | Type | Description
 ----------| ---- | -----------
 userId|string|User ID
 
-##### Example
+#### Example
 ```json
 {
   "userId": "M1HbGuj5olMh7IGSUxsRbZvjtWQ2"
 }
 ```
 
-#### Success
+### Success
 Response
 
 Parameter | Type | Description
@@ -233,7 +223,7 @@ textTitle|string|Text Title
 textContent|string|Text Content
 lastEditedOn|string|The string status showing the last time the text was edited
 
-##### Example
+#### Example
 ```json
 {
   {
@@ -245,9 +235,7 @@ lastEditedOn|string|The string status showing the last time the text was edited
 }
 ```
 
-#### Fail
+### Fail
 Response
 
 `404` User not found
-
-***
