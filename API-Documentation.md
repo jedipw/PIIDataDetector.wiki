@@ -192,7 +192,7 @@ Response
 
 ### URL
 
-`GET /api/text/:userId`
+`GET /api/text/get/:userId`
 
 ### Request Body
 
@@ -244,7 +244,7 @@ Response
 
 ### URL
 
-`GET /api/text/:textId`
+`GET /api/text/get/:textId`
 
 ### Request Body
 
@@ -341,3 +341,34 @@ Response
 Response
 
 `400` Fail to edit the content
+
+## Delete a text
+
+### URL
+
+`GET /api/text/delete/:textId`
+
+### Request Body
+
+Parameter | Type | Description
+----------| ---- | -----------
+textId|string|Text ID
+
+#### Example
+```json
+{
+  "textId": "4573782c4e4043c292b493d53adf8cb2"
+}
+```
+
+### Success
+
+Response
+
+`200` Successfully delete the text
+
+### Fail
+
+Response
+
+`400` Cannot delete the text
