@@ -37,7 +37,7 @@ Response
 
 ### URL
 
-`GET /api/user/getFullName`
+`GET /api/user/:userId`
 
 ### Request Body
 
@@ -192,7 +192,7 @@ Response
 
 ### URL
 
-`GET /api/text/getAllText`
+`GET /api/text/:userId`
 
 ### Request Body
 
