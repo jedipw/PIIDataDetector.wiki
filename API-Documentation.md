@@ -22,3 +22,10 @@ lastName|string|Last Name
   "lastName": "Nakvisai"
 }
 ```
+
+### Success
+Response
+`200` Successfully created the user
+
+### Fail
+`400` Fail to create the user
