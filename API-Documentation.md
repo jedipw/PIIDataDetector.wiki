@@ -346,18 +346,18 @@ Response
 
 ### URL
 
-`GET /api/text/deleteAllText/:userId`
+`DELETE /api/text/deleteAllText/:userId`
 
 ### Request Body
 
 Parameter | Type | Description
 ----------| ---- | -----------
-textId|string|Text ID
+userId|string|User ID
 
 #### Example
 ```json
 {
-  "textId": "4573782c4e4043c292b493d53adf8cb2"
+  "userId": "M1HbGuj5olMh7IGSUxsRbZvjtWQ2"
 }
 ```
 
@@ -365,19 +365,19 @@ textId|string|Text ID
 
 Response
 
-`200` Successfully delete the text
+`200` Successfully delete all texts
 
 ### Fail
 
 Response
 
-`400` Cannot delete the text
+`400` Cannot delete all texts
 
 ## Delete a text
 
 ### URL
 
-`GET /api/text/delete/:textId`
+`DELETE /api/text/deleteText/:textId`
 
 ### Request Body
 
