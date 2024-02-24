@@ -239,3 +239,43 @@ lastEditedOn|string|The string status showing the last time the text was edited
 Response
 
 `404` User not found
+
+## Get a text
+
+### URL
+
+`GET /api/text/:textId`
+
+### Request Body
+
+Parameter | Type | Description
+----------| ---- | -----------
+textId|string|Text ID
+
+#### Example
+```json
+{
+  "textId": "4573782c4e4043c292b493d53adf8cb2"
+}
+```
+
+### Success
+Response
+
+Parameter | Type | Description
+----------| ---- | -----------
+textTitle|string|Text Title
+textContent|string|Text Content
+
+#### Example
+```json
+{
+    "textTitle": "Design Thinking for innovation",
+    "textContent": "Design Thinking for innovation reflexion-Avril 2021-Nathalie Sylla Challenge & selection The tool I use to help all stakeholders finding their way through the complexity of a project is the mind map. What exactly is a mind map? According to the definition of Buzan T. and Buzan B. (1999, Dessine-moi l'intelligence. Paris: Les Éditions d'Organisation.), the mind map (or heuristic diagram) is a graphic representation technique that follows the natural functioning of the mind and allows the brain's potential to be released."
+}
+```
+
+### Fail
+Response
+
+`404` Text not found
