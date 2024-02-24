@@ -106,6 +106,35 @@ Response
 
 `400` Fail to change the full name
 
+## Delete a user
+
+### URL
+
+`DELETE /api/user/:userId`
+
+### Request Body
+
+Parameter | Type | Description
+----------| ---- | -----------
+userId|string|User ID
+
+#### Example
+```json
+{
+  "userId": "M1HbGuj5olMh7IGSUxsRbZvjtWQ2"
+}
+```
+
+### Success
+Response
+
+`200` Successfully delete the user
+
+### Fail
+Response
+
+`400` Cannot delete the user
+
 # Text
 
 ## Create a new text with title
