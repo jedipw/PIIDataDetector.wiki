@@ -74,3 +74,36 @@ lastName|string|Last Name
 Response
 
 `404` User not found
+
+### Change user's full name
+
+#### URL
+
+`PUT /api/user/changeFullName`
+
+#### Request Body
+
+Parameter | Type | Description
+----------| ---- | -----------
+userId|string|User ID
+firstName|string|First Name
+lastName|string|Last Name
+
+##### Example
+```json
+{
+  "userId": "M1HbGuj5olMh7IGSUxsRbZvjtWQ2",
+  "firstName": "Pawin",
+  "lastName": "Nakvisai"
+}
+```
+
+#### Success
+Response
+
+`200` Successfully change the full name
+
+#### Fail
+Response
+
+`400` Fail to change the full name
