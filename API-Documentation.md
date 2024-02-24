@@ -25,7 +25,10 @@ lastName|string|Last Name
 
 ### Success
 Response
+
 `200` Successfully created the user
 
 ### Fail
+Response
+
 `400` Fail to create the user
