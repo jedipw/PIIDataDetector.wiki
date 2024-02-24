@@ -310,3 +310,34 @@ Response
 Response
 
 `400` Fail to edit the title
+
+## Edit text content
+
+### URL
+
+`PUT /api/text/editContent`
+
+### Request Body
+
+Parameter | Type | Description
+----------| ---- | -----------
+textId|string|Text ID
+textContent|string|Text Content
+
+#### Example
+```json
+{
+  "textId": "4573782c4e4043c292b493d53adf8cb2",
+  "textContent": "Design Thinking for innovation reflexion-Avril 2021-Nathalie Sylla Challenge & selection The tool I use to help all stakeholders finding their way through the complexity of a project is the mind map. What exactly is a mind map? According to the definition of Buzan T. and Buzan B. (1999, Dessine-moi l'intelligence. Paris: Les Éditions d'Organisation.), the mind map (or heuristic diagram) is a graphic representation technique that follows the natural functioning of the mind and allows the brain's potential to be released."
+}
+```
+
+### Success
+Response
+
+`200` Successfully edit the content
+
+### Fail
+Response
+
+`400` Fail to edit the content
