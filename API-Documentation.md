@@ -156,6 +156,7 @@ lastName|string|Last Name
 Response
 
 `400` Invalid request body
+
 `500` Failed to change full name
 
 ## Delete a user
@@ -178,14 +179,39 @@ userId|string|User ID
 ```
 
 ### Success
+
 Response
 
-`200` Successfully delete the user
+Parameter | Type | Description
+----------| ---- | -----------
+message|string|Message Status
+user|Object|User Object
+
+Body of `user`
+
+Parameter | Type | Description
+----------| ---- | -----------
+userId|string|User ID
+firstName|string|First Name
+lastName|string|Last Name
+
+```json
+{
+    "message": "Successfully deleted user",
+    "user": {
+        "userId": "M1HbGuj5olMh7IGSUxsRbZvjtWQ2",
+        "firstName": "Pawin",
+        "lastName": "Nakvisai"
+    }
+}
+```
 
 ### Fail
 Response
 
-`400` Cannot delete the user
+`400` Invalid request body
+
+`500` Failed to delete user
 
 # Text
 
