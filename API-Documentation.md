@@ -525,12 +525,41 @@ textContent|string|Text Content
 ### Success
 Response
 
-`200` Successfully edit the content
+Parameter | Type | Description
+----------| ---- | -----------
+message|string|Message Status
+text|Object|Text Object
+
+Body of `text`
+
+Parameter | Type | Description
+----------| ---- | -----------
+textId|string|Text ID
+userId|string|User ID
+textTitle|string|Text Title
+textContent|string|Text Content
+lastEditedOn|string|The string status showing the last time the text was edited
+
+#### Example
+```json
+{
+  "message": "Successfully edited content",
+  "text": {
+        "textId": "4573782c4e4043c292b493d53adf8cb2",
+        "userId": "M1HbGuj5olMh7IGSUxsRbZvjtWQ2"
+        "textTitle": "Design Thinking for innovation",
+        "textContent": "Design Thinking for innovation reflexion-Avril 2021-Nathalie Sylla Challenge & selection The tool I use to help all stakeholders finding their way through the complexity of a project is the mind map. What exactly is a mind map? According to the definition of Buzan T. and Buzan B. (1999, Dessine-moi l'intelligence. Paris: Les Éditions d'Organisation.), the mind map (or heuristic diagram) is a graphic representation technique that follows the natural functioning of the mind and allows the brain's potential to be released.",
+        "lastEditedOn": "Today"
+  }
+}
+```
 
 ### Fail
 Response
 
-`400` Fail to edit the content
+`400` Invalid request body
+
+`500` Failed to edit content
 
 ## Delete all user's text
 
