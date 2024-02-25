@@ -24,14 +24,39 @@ lastName|string|Last Name
 ```
 
 ### Success
+
 Response
 
-`200` Successfully created the user
+Parameter | Type | Description
+----------| ---- | -----------
+message|string|Message Status
+user|Object|User Object
+
+Body of `user`
+
+Parameter | Type | Description
+----------| ---- | -----------
+userId|string|User ID
+firstName|string|First Name
+lastName|string|Last Name
+
+```json
+{
+    "message": "Successfully created user",
+    "user": {
+        "userId": "M1HbGuj5olMh7IGSUxsRbZvjtWQ2",
+        "firstName": "Pawin",
+        "lastName": "Nakvisai"
+    }
+}
+```
 
 ### Fail
+
 Response
 
-`400` Fail to create the user
+`400` Invalid request body
+`500` Failed to create user
 
 ## Get user's full name
 
