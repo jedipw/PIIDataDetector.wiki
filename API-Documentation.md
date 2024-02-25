@@ -241,19 +241,39 @@ Response
 
 Parameter | Type | Description
 ----------| ---- | -----------
+message|string|Message Status
+text|Object|Text Object
+
+Body of `text`
+
+Parameter | Type | Description
+----------| ---- | -----------
 textId|string|Text ID
+userId|string|User ID
+textTitle|string|Text Title
+textContent|string|Text Content
+lastEditedOn|string|The string status showing the last time the text was edited
 
 #### Example
 ```json
 {
-  "textId": "4573782c4e4043c292b493d53adf8cb2"
+  "message": "Successfully created text",
+  "text": {
+        "textId": "4573782c4e4043c292b493d53adf8cb2",
+        "userId": "M1HbGuj5olMh7IGSUxsRbZvjtWQ2"
+        "textTitle": "Design Thinking for innovation",
+        "textContent": "",
+        "lastEditedOn": "Today"
+  }
 }
 ```
 
 ### Fail
 Response
 
-`400` Fail to create the text
+`400` Invalid request body
+
+`500` Failed to create text
 
 ## Create a new text with content
 
