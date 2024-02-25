@@ -97,6 +97,8 @@ lastName|string|Last Name
 ### Fail
 Response
 
+`400` Invalid request body
+
 `404` User not found
 
 ## Change user's full name
