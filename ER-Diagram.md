@@ -1,1 +1,1 @@
-![PII Data Detector ER Diagram](https://github.com/jedipw/PIIDataDetector/assets/82791342/48e907f9-33c3-43ed-b46f-9d31616a2ca8)
+![PII Data Detector ER Diagram](https://github.com/jedipw/PIIDataDetector/assets/82791342/7d0aee5f-bce2-491c-91ff-1879e4bb45f5)
