@@ -125,14 +125,38 @@ lastName|string|Last Name
 ```
 
 ### Success
+
 Response
 
-`200` Successfully change the full name
+Parameter | Type | Description
+----------| ---- | -----------
+message|string|Message Status
+user|Object|User Object
+
+Body of `user`
+
+Parameter | Type | Description
+----------| ---- | -----------
+userId|string|User ID
+firstName|string|First Name
+lastName|string|Last Name
+
+```json
+{
+    "message": "Successfully changed full name",
+    "user": {
+        "userId": "M1HbGuj5olMh7IGSUxsRbZvjtWQ2",
+        "firstName": "Pawin",
+        "lastName": "Nakvisai"
+    }
+}
+```
 
 ### Fail
 Response
 
-`400` Fail to change the full name
+`400` Invalid request body
+`500` Failed to change full name
 
 ## Delete a user
 
