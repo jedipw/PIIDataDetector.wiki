@@ -56,6 +56,7 @@ lastName|string|Last Name
 Response
 
 `400` Invalid request body
+
 `500` Failed to create user
 
 ## Get user's full name
