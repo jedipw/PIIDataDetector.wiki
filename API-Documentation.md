@@ -1,3 +1,60 @@
+# Personally Identifiable Information (PII)
+
+## Get Personally Identifiable Information (PII)
+
+### URL
+
+`GET /api/pii`
+
+### Request Body
+
+Parameter | Type | Description
+----------| ---- | -----------
+textContent|string|Text Content
+
+#### Example
+```json
+{
+  "textContent": "Design Thinking for innovation reflexion-Avril 2021-Nathalie Sylla Challenge & selection The tool I use to help all stakeholders finding their way through the complexity of a project is the mind map. What exactly is a mind map? According to the definition of Buzan T. and Buzan B. (1999, Dessine-moi l'intelligence. Paris: Les Éditions d'Organisation.), the mind map (or heuristic diagram) is a graphic representation technique that follows the natural functioning of the mind and allows the brain's potential to be released."
+}
+```
+
+### Success
+
+Response
+
+Parameter | Type | Description
+----------| ---- | -----------
+result|Object[]|Result Object
+
+Body of `result`
+
+Parameter | Type | Description
+----------| ---- | -----------
+token|integer|Token number
+label|string|Label
+
+```json
+{
+    {
+      "token": 9,
+      "label": "B-NAME_STUDENT"
+    },
+    {
+      "token": 10,
+      "label": "I-NAME_STUDENT"
+    }
+}
+```
+
+### Fail
+
+Response
+
+`400` Invalid request body
+
+`500` Failed to get PII
+
 # User
 
 ## Create a new user
