@@ -398,7 +398,7 @@ Response
 
 ### URL
 
-`GET /api/text/getAllText/:userId`
+`GET /api/text/getAllTexts/:userId`
 
 ### Request Body
 
@@ -622,7 +622,7 @@ Response
 
 ### URL
 
-`DELETE /api/text/deleteAllText/:userId`
+`DELETE /api/text/deleteAllTexts/:userId`
 
 ### Request Body
 
