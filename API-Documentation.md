@@ -4,18 +4,18 @@
 
 ### URL
 
-`GET /api/pii`
+`GET /pii`
 
 ### Request Body
 
 Parameter | Type | Description
 ----------| ---- | -----------
-textContent|string|Text Content
+text|string|Text Content
 
 #### Example
 ```json
 {
-  "textContent": "Design Thinking for innovation reflexion-Avril 2021-Nathalie Sylla Challenge & selection The tool I use to help all stakeholders finding their way through the complexity of a project is the mind map. What exactly is a mind map? According to the definition of Buzan T. and Buzan B. (1999, Dessine-moi l'intelligence. Paris: Les Éditions d'Organisation.), the mind map (or heuristic diagram) is a graphic representation technique that follows the natural functioning of the mind and allows the brain's potential to be released."
+  "text": "Hello. My name is Pawin Nakvisai."
 }
 ```
 
@@ -25,25 +25,57 @@ Response
 
 Parameter | Type | Description
 ----------| ---- | -----------
-result|Object[]|Result Object
-
-Body of `result`
-
-Parameter | Type | Description
-----------| ---- | -----------
-token|integer|Token number
-label|string|Label
+data|Object|Data after adding the tokens and trailing whitespaces parameters
+prediction|Object|Predicted PII Data
 
 ```json
 {
-    {
-      "token": 9,
-      "label": "B-NAME_STUDENT"
-    },
-    {
-      "token": 10,
-      "label": "I-NAME_STUDENT"
-    }
+   "data": {
+      "document": 0,
+      "full_text": "Hello. My name is Pawin Nakvisai.",
+      "tokens": [
+         "Hello",
+         ".",
+         "My",
+         "name",
+         "is",
+         "Pawin",
+         "Nakvisai",
+         "."
+      ],
+      "trailing_whitespace": [
+         false,
+         true,
+         true,
+         true,
+         true,
+         true,
+         false,
+         false
+      ]
+   },
+   "prediction": {
+      "document": {
+         "0": 0,
+         "1": 0
+      },
+      "token": {
+         "0": 5,
+         "1": 6
+      },
+      "label": {
+         "0": "B-NAME_STUDENT",
+         "1": "I-NAME_STUDENT"
+      },
+      "token_str": {
+         "0": "Pawin",
+         "1": "Nakvisai"
+      },
+      "row_id": {
+         "0": 0,
+         "1": 1
+      }
+   }
 }
 ```
 
@@ -70,13 +102,15 @@ Parameter | Type | Description
 userId|string|User ID
 firstName|string|First Name
 lastName|string|Last Name
+email|string|Email
 
 #### Example
 ```json
 {
   "userId": "M1HbGuj5olMh7IGSUxsRbZvjtWQ2",
   "firstName": "Pawin",
-  "lastName": "Nakvisai"
+  "lastName": "Nakvisai",
+  "email": "pawinnak2@gmail.com"
 }
 ```
 
@@ -96,6 +130,7 @@ Parameter | Type | Description
 userId|string|User ID
 firstName|string|First Name
 lastName|string|Last Name
+email|string|Email
 
 ```json
 {
@@ -103,7 +138,8 @@ lastName|string|Last Name
     "user": {
         "userId": "M1HbGuj5olMh7IGSUxsRbZvjtWQ2",
         "firstName": "Pawin",
-        "lastName": "Nakvisai"
+        "lastName": "Nakvisai",
+        "email": "pawinnak2@gmail.com"
     }
 }
 ```
@@ -116,22 +152,22 @@ Response
 
 `500` Failed to create user
 
-## Get user's full name
+## Get user's detail
 
 ### URL
 
-`GET /api/user/:userId`
+`GET /api/user/:email`
 
 ### Request Body
 
 Parameter | Type | Description
 ----------| ---- | -----------
-userId|string|User ID
+email|string|Email
 
 #### Example
 ```json
 {
-  "userId": "M1HbGuj5olMh7IGSUxsRbZvjtWQ2"
+  "email": "pawinnak2@gmail.com"
 }
 ```
 
@@ -143,6 +179,7 @@ Parameter | Type | Description
 userId|string|User ID
 firstName|string|First Name
 lastName|string|Last Name
+email|string|Email
 
 #### Example
 ```json
@@ -150,6 +187,7 @@ lastName|string|Last Name
   "userId": "M1HbGuj5olMh7IGSUxsRbZvjtWQ2",
   "firstName": "Pawin",
   "lastName": "Nakvisai"
+  "email": "pawinnak2@gmail.com"
 }
 ```
 
@@ -179,7 +217,8 @@ lastName|string|Last Name
 {
   "userId": "M1HbGuj5olMh7IGSUxsRbZvjtWQ2",
   "firstName": "Pawin",
-  "lastName": "Nakvisai"
+  "lastName": "Nakvisai",
+  "email": "pawinnak2@gmail.com"
 }
 ```
 
@@ -199,6 +238,7 @@ Parameter | Type | Description
 userId|string|User ID
 firstName|string|First Name
 lastName|string|Last Name
+email|string|Email
 
 ```json
 {
@@ -206,7 +246,8 @@ lastName|string|Last Name
     "user": {
         "userId": "M1HbGuj5olMh7IGSUxsRbZvjtWQ2",
         "firstName": "Pawin",
-        "lastName": "Nakvisai"
+        "lastName": "Nakvisai",
+        "email": "pawinnak2@gmail.com"
     }
 }
 ```
@@ -253,6 +294,7 @@ Parameter | Type | Description
 userId|string|User ID
 firstName|string|First Name
 lastName|string|Last Name
+email|string|Email
 
 ```json
 {
@@ -260,7 +302,8 @@ lastName|string|Last Name
     "user": {
         "userId": "M1HbGuj5olMh7IGSUxsRbZvjtWQ2",
         "firstName": "Pawin",
-        "lastName": "Nakvisai"
+        "lastName": "Nakvisai",
+        "email": "pawinnak2@gmail.com"
     }
 }
 ```
