@@ -629,66 +629,6 @@ Response
 
 `500` Failed to edit title and content
 
-## Delete all user's texts
-
-### URL
-
-`DELETE /api/text/deleteAllTexts/:userId`
-
-### Request Body
-
-Parameter | Type | Description
-----------| ---- | -----------
-userId|string|User ID
-
-#### Example
-```json
-{
-  "userId": "M1HbGuj5olMh7IGSUxsRbZvjtWQ2"
-}
-```
-
-### Success
-Response
-
-Parameter | Type | Description
-----------| ---- | -----------
-message|string|Message Status
-text|Object[]|Text Objects
-
-Body of `text`
-
-Parameter | Type | Description
-----------| ---- | -----------
-textId|string|Text ID
-userId|string|User ID
-textTitle|string|Text Title
-textContent|string|Text Content
-lastEditedOn|DateTime|The string status showing the last time the text was edited
-
-#### Example
-```json
-{
-  "message": "Successfully deleted all texts",
-  "text": [
-    {
-        "textId": "4573782c4e4043c292b493d53adf8cb2",
-        "userId": "M1HbGuj5olMh7IGSUxsRbZvjtWQ2"
-        "textTitle": "Design Thinking for innovation",
-        "textContent": "Design Thinking for innovation reflexion-Avril 2021-Nathalie Sylla Challenge & selection The tool I use to help all stakeholders finding their way through the complexity of a project is the mind map. What exactly is a mind map? According to the definition of Buzan T. and Buzan B. (1999, Dessine-moi l'intelligence. Paris: Les Éditions d'Organisation.), the mind map (or heuristic diagram) is a graphic representation technique that follows the natural functioning of the mind and allows the brain's potential to be released.",
-        "lastEditedOn": "2024-04-21T06:12:11.187Z"
-    }
-  ]
-}
-```
-
-### Fail
-Response
-
-`400` Invalid request body
-
-`500` Failed to delete all texts
-
 ## Delete a text
 
 ### URL
