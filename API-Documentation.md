@@ -320,6 +320,68 @@ Response
 
 `500` Failed to create text
 
+## Create a new text with title and content
+
+### URL
+
+`POST /api/text/createTextWithTitleAndContent`
+
+### Request Body
+
+Parameter | Type | Description
+----------| ---- | -----------
+userId|string|User ID
+textTitle|string|Text Title
+textContent|string|Text Content
+
+#### Example
+```json
+{
+  "userId": "M1HbGuj5olMh7IGSUxsRbZvjtWQ2",
+  "textTitle": "Design Thinking for innovation",
+  "textContent": "Design Thinking for innovation reflexion-Avril 2021-Nathalie Sylla Challenge & selection The tool I use to help all stakeholders finding their way through the complexity of a project is the mind map. What exactly is a mind map? According to the definition of Buzan T. and Buzan B. (1999, Dessine-moi l'intelligence. Paris: Les Éditions d'Organisation.), the mind map (or heuristic diagram) is a graphic representation technique that follows the natural functioning of the mind and allows the brain's potential to be released."
+}
+```
+
+### Success
+Response
+
+Parameter | Type | Description
+----------| ---- | -----------
+message|string|Message Status
+text|Object|Text Object
+
+Body of `text`
+
+Parameter | Type | Description
+----------| ---- | -----------
+textId|string|Text ID
+userId|string|User ID
+textTitle|string|Text Title
+textContent|string|Text Content
+lastEditedOn|DateTime|The string status showing the last time the text was edited
+
+#### Example
+```json
+{
+  "message": "Successfully created text",
+  "text": {
+        "textId": "4573782c4e4043c292b493d53adf8cb2",
+        "userId": "M1HbGuj5olMh7IGSUxsRbZvjtWQ2"
+        "textTitle": "Design Thinking for innovation",
+        "textContent": "Design Thinking for innovation reflexion-Avril 2021-Nathalie Sylla Challenge & selection The tool I use to help all stakeholders finding their way through the complexity of a project is the mind map. What exactly is a mind map? According to the definition of Buzan T. and Buzan B. (1999, Dessine-moi l'intelligence. Paris: Les Éditions d'Organisation.), the mind map (or heuristic diagram) is a graphic representation technique that follows the natural functioning of the mind and allows the brain's potential to be released.",
+        "lastEditedOn": "2024-04-21T06:12:11.187Z"
+  }
+}
+```
+
+### Fail
+Response
+
+`400` Invalid request body
+
+`500` Failed to create text
+
 ## Get all user's text
 
 ### URL
@@ -384,54 +446,6 @@ Response
 `400` Invalid request body
 
 `404` User not found
-
-## Get a text
-
-### URL
-
-`GET /api/text/getText/:textId`
-
-### Request Body
-
-Parameter | Type | Description
-----------| ---- | -----------
-textId|string|Text ID
-
-#### Example
-```json
-{
-  "textId": "4573782c4e4043c292b493d53adf8cb2"
-}
-```
-
-### Success
-Response
-
-Parameter | Type | Description
-----------| ---- | -----------
-textId|string|Text ID
-userId|string|User ID
-textTitle|string|Text Title
-textContent|string|Text Content
-lastEditedOn|DateTime|The string status showing the last time the text was edited
-
-#### Example
-```json
-{
-  "textId": "4573782c4e4043c292b493d53adf8cb2",
-  "userId": "M1HbGuj5olMh7IGSUxsRbZvjtWQ2",
-  "textTitle": "Design Thinking for innovation",
-  "textContent": "Design Thinking for innovation reflexion-Avril 2021-Nathalie Sylla Challenge & selection The tool I use to help all stakeholders finding their way through the complexity of a project is the mind map. What exactly is a mind map? According to the definition of Buzan T. and Buzan B. (1999, Dessine-moi l'intelligence. Paris: Les Éditions d'Organisation.), the mind map (or heuristic diagram) is a graphic representation technique that follows the natural functioning of the mind and allows the brain's potential to be released.",
-  "lastEditedOn": "2024-04-21T06:12:11.187Z"    
-}
-```
-
-### Fail
-Response
-
-`400` Invalid request body
-
-`404` Text not found
 
 ## Edit text title
 
